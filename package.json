@@ -43,7 +43,7 @@
     "typescript": "7.0.2",
     "@types/node": "24.12.2"
   },
-  "version": "1.0.2",
+  "version": "1.0.3",
   "publishConfig": {
     "access": "public"
   },
@@ -59,5 +59,9 @@
     "UPSTREAM.md",
     "NOTICE",
     "CHANGELOG.md"
-  ]
+  ],
+  "overrides": {
+    "glob@>=9 <14.0.3": "14.0.3",
+    "minimatch@>=7 <11.0.4": "11.0.4"
+  }
 }

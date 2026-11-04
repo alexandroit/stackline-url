@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/url/)** | **[npm](https://www.npmjs.com/package/@stackline/url)** | **[Issues](https://github.com/alexandroit/stackline-url/issues)** | **[Repository](https://github.com/alexandroit/stackline-url)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/url@1.0.2` |
+| Package | `@stackline/url@1.0.3` |
 | API target | `url@0.11.4` |
 | Supported Node.js | `>= 0.4` |
 | License | `MIT` |
